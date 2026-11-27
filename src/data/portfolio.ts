@@ -5,6 +5,9 @@
 
 export type Palette = { from: string; via: string; to: string; accent: string };
 
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL.slice(0, -1) : import.meta.env.BASE_URL;
+export const asset = (path: string) => (path.startsWith('http') ? path : `${base}${path.startsWith('/') ? '' : '/'}${path}`);
+
 export const profile = {
   fullName: 'Dhanush Padma',
   displayName: 'Dhanush Padma',
@@ -22,10 +25,11 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/padma-dhanush-1893a6338',
     github: 'https://github.com/kanna857',
   },
-  resumePdf: '/assets/Dhanush_Padma_Resume.pdf',
+  resumePdf: asset('/assets/Dhanush_Padma_Resume.pdf'),
   portrait: {
-    src: '/assets/portrait-720.webp',
-    srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
+    src: asset('/assets/portrait-720.webp'),
+    avatarSrc: asset('/assets/portrait-420.webp'),
+    srcSet: `${asset('/assets/portrait-420.webp')} 420w, ${asset('/assets/portrait-720.webp')} 720w, ${asset('/assets/portrait-1100.webp')} 1100w`,
     alt: 'Portrait of Dhanush Padma',
   },
   interests: ['Multi-Agent Systems', 'Medical AI & Imaging', 'Edge AI Deployment'],
@@ -363,43 +367,43 @@ export type Certification = { issuer: string; name: string; link: string };
 
 export const certifications: Certification[] = [
   // Google & AWS
-  { issuer: 'Google', name: 'Google Cloud Generative AI Studio', link: '/assets/certificates/GOOGLR/google cloud.pdf' },
-  { issuer: 'Google', name: 'Google AI Essentials', link: '/assets/certificates/Google_AI_Essentials.pdf' },
-  { issuer: 'AWS', name: 'AWS Building Language Models', link: '/assets/certificates/AWS/aws bulding modes.pdf' },
-  { issuer: 'AWS', name: 'AWS Solutions Architecture Job Simulation', link: '/assets/certificates/JOB SIMLUATION/AWS.pdf' },
+  { issuer: 'Google', name: 'Google Cloud Generative AI Studio', link: asset('/assets/certificates/GOOGLR/google cloud.pdf') },
+  { issuer: 'Google', name: 'Google AI Essentials', link: asset('/assets/certificates/Google_AI_Essentials.pdf') },
+  { issuer: 'AWS', name: 'AWS Building Language Models', link: asset('/assets/certificates/AWS/aws bulding modes.pdf') },
+  { issuer: 'AWS', name: 'AWS Solutions Architecture Job Simulation', link: asset('/assets/certificates/JOB SIMLUATION/AWS.pdf') },
 
   // NPTEL
-  { issuer: 'NPTEL', name: 'Machine Learning', link: '/assets/certificates/nptel.pdf' },
-  { issuer: 'NPTEL', name: 'Python for Data Science', link: '/assets/certificates/nptel.pdf' },
-  { issuer: 'NPTEL', name: 'E-Business (Elite Certification)', link: '/assets/certificates/E-BUSS.pdf' },
+  { issuer: 'NPTEL', name: 'Machine Learning', link: asset('/assets/certificates/nptel.pdf') },
+  { issuer: 'NPTEL', name: 'Python for Data Science', link: asset('/assets/certificates/nptel.pdf') },
+  { issuer: 'NPTEL', name: 'E-Business (Elite Certification)', link: asset('/assets/certificates/E-BUSS.pdf') },
 
   // IBM Cloud & AI
-  { issuer: 'IBM', name: 'IBM Watson Studio Certification', link: '/assets/certificates/ibm/AI.pdf' },
-  { issuer: 'IBM', name: 'IBM Cloud Essentials & Application Developer', link: '/assets/certificates/ibm/cloud.png' },
-  { issuer: 'IBM', name: 'Computer Vision 101', link: '/assets/certificates/ibm/computer vision 101.pdf' },
-  { issuer: 'IBM', name: 'Deep Learning for Developers', link: '/assets/certificates/ibm/deep learing for devlopers.pdf' },
-  { issuer: 'IBM', name: 'Deep Learning', link: '/assets/certificates/ibm/deep learing.pdf' },
-  { issuer: 'IBM', name: 'Generative Models for Developers', link: '/assets/certificates/ibm/generativ models for developers.pdf' },
-  { issuer: 'IBM', name: 'Generative AI Engineering', link: '/assets/certificates/ibm/genrative Ai lashing.pdf' },
-  { issuer: 'IBM', name: 'Introduction to Natural Language Processing (NLP)', link: '/assets/certificates/ibm/into to nlp.pdf' },
-  { issuer: 'IBM', name: 'Introduction to AI', link: '/assets/certificates/ibm/introduction to AI.pdf' },
-  { issuer: 'IBM', name: 'Introduction to OpenAI', link: '/assets/certificates/ibm/introduction to open ai.pdf' },
-  { issuer: 'IBM', name: 'OpenAI GPT-3 for Developers', link: '/assets/certificates/ibm/openai generative pre-trained transformer 3 (gpt-3) for developers.pdf' },
-  { issuer: 'IBM', name: 'Prompt Engineering', link: '/assets/certificates/ibm/Prompt engering.pdf' },
-  { issuer: 'IBM', name: 'Introduction to Robotic Process Automation (RPA)', link: '/assets/certificates/ibm/introduction to rpa.pdf' },
-  { issuer: 'IBM', name: 'Agile Scrum in Practice', link: '/assets/certificates/ibm/Agile Scrum in Practice.pdf' },
-  { issuer: 'IBM', name: 'Professional Skills: Working in a Digital World', link: '/assets/certificates/ibm/time-mangement.pdf' },
+  { issuer: 'IBM', name: 'IBM Watson Studio Certification', link: asset('/assets/certificates/ibm/AI.pdf') },
+  { issuer: 'IBM', name: 'IBM Cloud Essentials & Application Developer', link: asset('/assets/certificates/ibm/cloud.png') },
+  { issuer: 'IBM', name: 'Computer Vision 101', link: asset('/assets/certificates/ibm/computer vision 101.pdf') },
+  { issuer: 'IBM', name: 'Deep Learning for Developers', link: asset('/assets/certificates/ibm/deep learing for devlopers.pdf') },
+  { issuer: 'IBM', name: 'Deep Learning', link: asset('/assets/certificates/ibm/deep learing.pdf') },
+  { issuer: 'IBM', name: 'Generative Models for Developers', link: asset('/assets/certificates/ibm/generativ models for developers.pdf') },
+  { issuer: 'IBM', name: 'Generative AI Engineering', link: asset('/assets/certificates/ibm/genrative Ai lashing.pdf') },
+  { issuer: 'IBM', name: 'Introduction to Natural Language Processing (NLP)', link: asset('/assets/certificates/ibm/into to nlp.pdf') },
+  { issuer: 'IBM', name: 'Introduction to AI', link: asset('/assets/certificates/ibm/introduction to AI.pdf') },
+  { issuer: 'IBM', name: 'Introduction to OpenAI', link: asset('/assets/certificates/ibm/introduction to open ai.pdf') },
+  { issuer: 'IBM', name: 'OpenAI GPT-3 for Developers', link: asset('/assets/certificates/ibm/openai generative pre-trained transformer 3 (gpt-3) for developers.pdf') },
+  { issuer: 'IBM', name: 'Prompt Engineering', link: asset('/assets/certificates/ibm/Prompt engering.pdf') },
+  { issuer: 'IBM', name: 'Introduction to Robotic Process Automation (RPA)', link: asset('/assets/certificates/ibm/introduction to rpa.pdf') },
+  { issuer: 'IBM', name: 'Agile Scrum in Practice', link: asset('/assets/certificates/ibm/Agile Scrum in Practice.pdf') },
+  { issuer: 'IBM', name: 'Professional Skills: Working in a Digital World', link: asset('/assets/certificates/ibm/time-mangement.pdf') },
 
   // Industry Job Simulations
-  { issuer: 'JPMorgan Chase', name: 'Software Engineering Job Simulation', link: '/assets/certificates/JOB SIMLUATION/jp.pdf' },
-  { issuer: 'Accenture', name: 'Software Engineering Job Simulation', link: '/assets/certificates/JOB SIMLUATION/accencture.pdf' },
-  { issuer: 'Deloitte', name: 'Technology Consulting Job Simulation', link: '/assets/certificates/JOB SIMLUATION/delotte.pdf' },
-  { issuer: 'Tata', name: 'GenAI Powered Data Analytics Simulation', link: '/assets/certificates/JOB SIMLUATION/tata gen ai.pdf' },
+  { issuer: 'JPMorgan Chase', name: 'Software Engineering Job Simulation', link: asset('/assets/certificates/JOB SIMLUATION/jp.pdf') },
+  { issuer: 'Accenture', name: 'Software Engineering Job Simulation', link: asset('/assets/certificates/JOB SIMLUATION/accencture.pdf') },
+  { issuer: 'Deloitte', name: 'Technology Consulting Job Simulation', link: asset('/assets/certificates/JOB SIMLUATION/delotte.pdf') },
+  { issuer: 'Tata', name: 'GenAI Powered Data Analytics Simulation', link: asset('/assets/certificates/JOB SIMLUATION/tata gen ai.pdf') },
 
   // Specialized Foundations
-  { issuer: 'Elements of AI', name: 'Elements of AI Certification', link: '/assets/certificates/element ai.png' },
-  { issuer: 'AI Institute', name: 'Introduction to Artificial Intelligence', link: '/assets/certificates/ai 2.pdf' },
-  { issuer: 'Corporate Skills', name: 'Professional Email Writing Skills', link: '/assets/certificates/ibm/email.pdf' },
+  { issuer: 'Elements of AI', name: 'Elements of AI Certification', link: asset('/assets/certificates/element ai.png') },
+  { issuer: 'AI Institute', name: 'Introduction to Artificial Intelligence', link: asset('/assets/certificates/ai 2.pdf') },
+  { issuer: 'Corporate Skills', name: 'Professional Email Writing Skills', link: asset('/assets/certificates/ibm/email.pdf') },
 
   // Industry Internship Credentials
   { issuer: 'Bharat Dynamics', name: 'BDL Internship Credential (RBAC Security)', link: 'https://drive.google.com/file/d/1A-PcIhzkb8y8DoschAzRJeanuBRfC4yI/view?usp=sharing' },
