@@ -366,9 +366,25 @@ export const achievements: Achievement[] = [
 export type Certification = { issuer: string; name: string; link: string };
 
 export const certifications: Certification[] = [
-  // Google & AWS
+  // Space & Geodata Research
+  { issuer: 'ISRO / IIRS', name: 'AI/ML for Geodata Analytics', link: asset('/assets/certificates/isro_geodata_analytics.pdf') },
+
+  // Frontier AI & Foundation Models
+  { issuer: 'OpenAI', name: 'OpenAI Academy: Apply AI at Work Pathway', link: 'https://lnkd.in/p/d8gvVAVr' },
+  { issuer: 'Anthropic', name: 'Claude 101 (Claude Academy)', link: 'https://lnkd.in/p/dV9E3MfU' },
+  { issuer: 'Databricks', name: 'Databricks Accredited Generative AI Fundamentals', link: 'https://lnkd.in/p/dN28R3QN' },
+  { issuer: 'Cambridge', name: 'Cambridge English Preliminary (PET) – CEFR Level B1', link: 'https://lnkd.in/p/dcWEQFsB' },
+
+  // Google Cloud & AI
+  { issuer: 'Google', name: 'Google Prompting Essentials Specialization', link: asset('/assets/certificates/GOOGLR/Google_Prompting_Essentials_Specialization.pdf') },
+  { issuer: 'Google', name: 'Design Prompts for Everyday Work Tasks', link: asset('/assets/certificates/GOOGLR/Google_Design_Prompts_for_Everyday_Work_Tasks.pdf') },
+  { issuer: 'Google', name: 'Prompt Design in Vertex AI', link: asset('/assets/certificates/GOOGLR/Google_Cloud_Prompt_Design_in_Vertex_AI.jpg') },
+  { issuer: 'Google', name: 'Introduction to Large Language Models', link: asset('/assets/certificates/GOOGLR/Google_Cloud_Introduction_to_Large_Language_Models.png') },
+  { issuer: 'Google', name: 'Applying AI Principles with Google Cloud', link: asset('/assets/certificates/GOOGLR/Google_Cloud_Applying_AI_Principles.png') },
   { issuer: 'Google', name: 'Google Cloud Generative AI Studio', link: asset('/assets/certificates/GOOGLR/google cloud.pdf') },
   { issuer: 'Google', name: 'Google AI Essentials', link: asset('/assets/certificates/Google_AI_Essentials.pdf') },
+
+  // AWS
   { issuer: 'AWS', name: 'AWS Building Language Models', link: asset('/assets/certificates/AWS/aws bulding modes.pdf') },
   { issuer: 'AWS', name: 'AWS Solutions Architecture Job Simulation', link: asset('/assets/certificates/JOB SIMLUATION/AWS.pdf') },
 
@@ -794,8 +810,8 @@ export const introSlides: IntroSlide[] = [
   },
   {
     kicker: 'Competitions & Certifications',
-    title: 'National Finalist & 23+ Certifications',
-    lines: ['Smart India Hackathon 2025 Finalist · NASA Space Apps · ISRO Hackathon', 'Google Cloud GenAI Studio · AWS Building LLMs · IBM Watson · NPTEL'],
+    title: 'National Finalist & 33+ Certifications',
+    lines: ['Smart India Hackathon 2025 Finalist · NASA Space Apps · ISRO Hackathon', 'OpenAI · Claude · Databricks · Google GenAI · AWS · IBM · Cambridge'],
   },
   {
     kicker: 'Current Mission',
