@@ -810,7 +810,7 @@ export const introSlides: IntroSlide[] = [
   },
   {
     kicker: 'Competitions & Certifications',
-    title: 'National Finalist & 33+ Certifications',
+    title: 'National Finalist & 43+ Certifications',
     lines: ['Smart India Hackathon 2025 Finalist · NASA Space Apps · ISRO Hackathon', 'OpenAI · Claude · Databricks · Google GenAI · AWS · IBM · Cambridge'],
   },
   {
@@ -830,35 +830,35 @@ export const viewerProfiles: {
   color: string;
   order: SectionId[];
 }[] = [
-  {
-    id: 'dhanush',
-    name: 'Dhanush',
-    blurb: 'The full series, in order',
-    color: '#e5132b',
-    order: ['about', 'journey', 'originals', 'picks', 'skills', 'moments', 'story'],
-  },
-  {
-    id: 'recruiter',
-    name: 'Recruiter',
-    blurb: 'Resume, achievements & skills first',
-    color: '#4cc9ff',
-    order: ['story', 'moments', 'skills', 'originals', 'about', 'journey', 'picks'],
-  },
-  {
-    id: 'developer',
-    name: 'Developer',
-    blurb: 'Projects, stack & GitHub first',
-    color: '#46e3a8',
-    order: ['originals', 'skills', 'journey', 'moments', 'about', 'picks', 'story'],
-  },
-  {
-    id: 'creative',
-    name: 'Creative',
-    blurb: 'The story arc & highlights first',
-    color: '#ffb547',
-    order: ['journey', 'picks', 'originals', 'moments', 'about', 'skills', 'story'],
-  },
-];
+    {
+      id: 'dhanush',
+      name: 'Dhanush',
+      blurb: 'The full series, in order',
+      color: '#e5132b',
+      order: ['about', 'journey', 'originals', 'picks', 'skills', 'moments', 'story'],
+    },
+    {
+      id: 'recruiter',
+      name: 'Recruiter',
+      blurb: 'Resume, achievements & skills first',
+      color: '#4cc9ff',
+      order: ['story', 'moments', 'skills', 'originals', 'about', 'journey', 'picks'],
+    },
+    {
+      id: 'developer',
+      name: 'Developer',
+      blurb: 'Projects, stack & GitHub first',
+      color: '#46e3a8',
+      order: ['originals', 'skills', 'journey', 'moments', 'about', 'picks', 'story'],
+    },
+    {
+      id: 'creative',
+      name: 'Creative',
+      blurb: 'The story arc & highlights first',
+      color: '#ffb547',
+      order: ['journey', 'picks', 'originals', 'moments', 'about', 'skills', 'story'],
+    },
+  ];
 
 export const sectionMeta: Record<SectionId, { nav: string; card: string; meta: string; palette: Palette }> = {
   about: { nav: 'About', card: 'About Me', meta: 'The Pilot • Education & internships', palette: violet },
